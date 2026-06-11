@@ -1,0 +1,1 @@
+# GradeMate HR - Privacy Policy
